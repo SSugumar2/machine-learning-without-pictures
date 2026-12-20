@@ -53,7 +53,8 @@ You can skip the other one. Nothing later depends on it.
 - An underscore starts a small lowered label. So `x_2` is "x two", the second x.
 - Greek letters are written by name, such as alpha and sigma.
 - Coordinates are written (x, y).
-- Positions in a table of numbers are written (row, column), and we count from 1, as in maths books. Python counts from 0, and we say so wherever it matters.
+- Positions in a table of numbers are written (row, column), and we count from 1, as in maths books.
+- Many programming languages, including Python, which we use throughout these walkthroughs, index sequence elements starting at 0. If `sequence` contains 10, 20 and 30 in that order, `sequence[1]` gives you 20, even if you expected 10. The first element has index 0, the second has index 1 and the third has index 2. Trying to get the third element with `sequence[3]` raises an `IndexError` because index 3 is out of range. If you count positions from 1, the element in position n has index `n - 1` in Python. We point out this difference wherever it matters.
 
 ## How numbers are rounded
 
