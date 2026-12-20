@@ -1,0 +1,17 @@
+numpy
+scipy
+scikit-learn
+statsmodels
+xgboost
+lightgbm
+catboost
+umap-learn
+mlxtend
+pandas
+networkx
+nltk
+vaderSentiment
+lifelines
+prophet
+librosa
+shap
